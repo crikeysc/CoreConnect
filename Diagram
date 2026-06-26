@@ -1,1 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile>
+  <diagram name="OT Zone Conduit">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
 
+        <!-- Cloud -->
+        <mxCell id="cloud" value="CLOUD ZONE&#xa;FactoryTalk Hub / RA" style="rounded=1;strokeColor=#000000;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- WAN -->
+        <mxCell id="wan" value="WAN EDGE&#xa;Cradlepoint R920" style="rounded=1;fillColor=#fff2cc;" vertex="1" parent="1">
+          <mxGeometry x="300" y="120" width="250" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Stratix -->
+        <mxCell id="core" value="STRATIX 5800&#xa;QoS / VLAN / Rate Limit" style="rounded=1;fillColor=#d5e8d4;" vertex="1" parent="1">
+          <mxGeometry x="200" y="220" width="450" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- OT -->
+        <mxCell id="ot" value="OT CONTROL&#xa;PLCs / SCADA" style="rounded=1;fillColor=#e1d5e7;" vertex="1" parent="1">
+          <mxGeometry x="50" y="360" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- RA -->
+        <mxCell id="ra" value="RA / RDS&#xa;ThinManager" style="rounded=1;fillColor=#e1d5e7;" vertex="1" parent="1">
+          <mxGeometry x="260" y="360" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- IT -->
+        <mxCell id="it" value="IT DATA&#xa;Historian / Reports" style="rounded=1;fillColor=#e1d5e7;" vertex="1" parent="1">
+          <mxGeometry x="470" y="360" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- CCTV -->
+        <mxCell id="cctv" value="CCTV&#xa;Reolink Camera&#xa;LOW PRIORITY" style="rounded=1;fillColor=#f8cecc;" vertex="1" parent="1">
+          <mxGeometry x="680" y="360" width="180" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Connectors -->
+        <mxCell id="c1" edge="1" parent="1" source="cloud" target="wan"/>
+        <mxCell id="c2" edge="1" parent="1" source="wan" target="core"/>
+        <mxCell id="c3" edge="1" parent="1" source="core" target="ot"/>
+        <mxCell id="c4" edge="1" parent="1" source="core" target="ra"/>
+        <mxCell id="c5" edge="1" parent="1" source="core" target="it"/>
+        <mxCell id="c6" edge="1" parent="1" source="core" target="cctv" style="strokeColor=#ff0000;dashed=1"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
